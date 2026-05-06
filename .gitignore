@@ -1,0 +1,85 @@
+# 🎯 Combined .gitignore for Skill Finder (Flutter + Python)
+
+# -------------------------------------------------------------------------
+# Flutter / Dart
+# -------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.metadata
+
+# Symbolication / Obfuscation
+app.*.symbols
+app.*.map.json
+
+# Android Studio artifacts
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# -------------------------------------------------------------------------
+# Python (backend-python)
+# -------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------------------------------------------------------------------------
+# Firebase (Recommended to ignore sensitive config)
+# -------------------------------------------------------------------------
+# Uncomment if you want to keep your project config private
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist
+# lib/firebase_options.dart
+
+# -------------------------------------------------------------------------
+# IDEs & Editors
+# -------------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.history/
+.project
+.settings/
+.classpath
+.factorypath
+
+# -------------------------------------------------------------------------
+# OS Specific
+# -------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# -------------------------------------------------------------------------
+# Miscellaneous
+# -------------------------------------------------------------------------
+*.log
+*.bak
+*.swp
+*.tmp
+node_modules/
+dist/
